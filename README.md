@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Shaik Misbah Taj! 👋
 
-<!--
-**shaikmisbahtaj12-cmyk/shaikmisbahtaj12-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student at Kishkinda University.
 
-Here are some ideas to get you started:
+💻 I'm learning programming and exploring the world of technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+🚀 About Me
+
+- 🌱 Currently learning C, Java and Python.
+- 🎯 Interested in Software Development and Artificial Intelligence.
+- 📚 Improving my problem-solving skills.
+- 💡 Building my coding knowledge through projects.
+
+🛠️ Languages & Skills
+
+- C
+- Java
+- Python
+
+📫 Connect With Me
+
+- GitHub: "My GitHub Profile" (https://github.com/shaikmisbahtaj12-cmyk)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+
+
+
 -->
